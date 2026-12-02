@@ -1,0 +1,190 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Overpass', sans-serif;
+    background-color: #121417;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 410px;
+}
+
+/* Rating Card */
+.rating-card,
+.thank-you-card {
+    background: linear-gradient(145deg, #252d37, #171e28);
+    padding: 32px;
+    border-radius: 25px;
+}
+
+/* Star Icon */
+.star-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #303b49;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+/* Heading */
+h1,
+h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+.rating-card p,
+.thank-you-card p {
+    color: #959eac;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Rating Buttons */
+.rating-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.rating-btn {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+
+    background-color: #303b49;
+    color: #959eac;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rating-btn:hover {
+    background-color: #fb7413;
+    color: white;
+}
+
+.rating-btn.active {
+    background-color: #959eac;
+    color: white;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #fb7413;
+    color: white;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: white;
+    color: #fb7413;
+}
+
+/* Thank You Card */
+.thank-you-card {
+    text-align: center;
+}
+
+.thank-you-image {
+    width: 150px;
+    margin: 10px auto 25px;
+}
+
+/* Selected Rating */
+.selected-rating {
+    display: inline-block;
+
+    background-color: #303b49;
+    color: #fb7413;
+
+    padding: 8px 18px;
+    border-radius: 25px;
+
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.thank-you-card h2 {
+    margin-bottom: 15px;
+}
+
+/* Hidden */
+.hidden {
+    display: none;
+}
+
+/* Footer */
+.attribution {
+    position: fixed;
+    bottom: 10px;
+
+    color: #959eac;
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: #fb7413;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+
+    .rating-card,
+    .thank-you-card {
+        padding: 25px;
+    }
+
+    h1,
+    h2 {
+        font-size: 24px;
+    }
+
+    .rating-btn {
+        width: 42px;
+        height: 42px;
+    }
+}
